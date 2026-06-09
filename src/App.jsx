@@ -9,7 +9,7 @@ function Header() {
       <img src={foto_proa} alt='Minha foto' className='header-foto' />
       <div className='info'>
         <h1>Raquel Alves</h1>
-        <p className='cargo'>UI/UX Designer</p>
+        <p className='cargo'>Designer UI/UX & Desenvolvedora Web</p>
         <a href="mailto:raquelalves8367@gmail.com" className='email'>
           raquelalves8367@gmail.com
         </a>
